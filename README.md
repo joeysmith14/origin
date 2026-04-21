@@ -1,1 +1,2 @@
 # origin
+https://github.com/git/git.git
